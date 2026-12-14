@@ -1,29 +1,27 @@
 {
- "owner": "alexrivera",
- "fetchedAt": "2026-11-25T09:11:39.315Z",
+ "owner": "MuhammadUsama-Ashraf",
+ "fetchedAt": "2026-12-08T01:46:39.321Z",
  "about": {
-  "repo": "alexrivera",
+  "repo": "MuhammadUsama-Ashraf",
   "lines": [
-   "# Alex Rivera",
+   "# Muhammad Usama Ashraf",
    "",
-   "Systems and full-stack engineer building developer tools, distributed storage engines, and open-source software.",
+   "Technical Project Manager and Product Owner with 7+ years taking web and mobile products from idea to launch for international clients. I run Scrum teams, turn market research and stakeholder input into roadmaps and backlogs, and automate workflows with Make, Zapier and n8n.",
    "",
-   "San Francisco · Open Source",
+   "Ilmenau, Germany · MSc student at TU Ilmenau · open to roles in Germany",
    "",
-   "[GitHub](https://github.com/alexrivera)",
-   "[LinkedIn](https://www.linkedin.com/in/alexrivera)",
-   "[X / Twitter](https://x.com/alexrivera)",
-   "[Blog](https://alexrivera.dev/blog)"
+   "[LinkedIn](https://www.linkedin.com/in/muhamad-usama-ashraf/)",
+   "[GitHub](https://github.com/MuhammadUsama-Ashraf)"
   ]
  },
  "projects": [
   {
-   "repo": "pulsedb",
-   "url": "https://github.com/alexrivera/pulsedb",
-   "description": "An embedded time-series storage engine written in Rust with sub-millisecond range queries and vectorized compression.",
-   "tag": "Database · Rust",
+   "repo": "hatch-social",
+   "url": "https://hatch.social/",
+   "description": "All-in-one creator platform for content creators, students and entrepreneurs.",
+   "tag": "Product · SaaS",
    "stars": null,
-   "language": "Rust",
+   "language": "Scrum",
    "pushed": null,
    "forks": null,
    "watchers": null,
@@ -34,132 +32,35 @@
    "commits": null,
    "files": null,
    "counts": {},
-   "github": "https://github.com/alexrivera/pulsedb",
+   "github": null,
    "stack": [
-    "Rust",
-    "SQLite",
-    "WebAssembly",
-    "TypeScript"
-   ],
-   "images": [
-    {
-     "file": "shots/project-1.svg",
-     "source": "shots/project-1.svg",
-     "alt": "PulseDB screenshot 1",
-     "xray": false
-    }
-   ],
-   "lines": [
-    "# PulseDB",
-    "",
-    "\u0001IMG0\u0001",
-    "",
-    "### An embedded time-series storage engine written in Rust with sub-millisecond range queries and vectorized compression.",
-    "",
-    "PulseDB is a lightweight embedded time-series database designed for edge",
-    "telemetry and local developer metrics. It features gorilla-style delta",
-    "encoding, memory-mapped segment files, and a zero-allocation query iterator.",
-    "",
-    "Built with Rust · SQLite · WebAssembly · TypeScript",
-    "",
-    "[Visit](https://github.com/alexrivera/pulsedb)"
-   ]
-  },
-  {
-   "repo": "termflow",
-   "url": "https://github.com/alexrivera/termflow",
-   "description": "A fast terminal multiplexer and task runner with live dependency graphs and structured log filtering.",
-   "tag": "CLI · Go",
-   "stars": null,
-   "language": "Go",
-   "pushed": null,
-   "forks": null,
-   "watchers": null,
-   "issues": null,
-   "license": null,
-   "created": null,
-   "branch": "main",
-   "commits": null,
-   "files": null,
-   "counts": {},
-   "github": "https://github.com/alexrivera/termflow",
-   "stack": [
-    "Go",
-    "Terminal",
-    "Docker",
-    "Linux"
-   ],
-   "images": [
-    {
-     "file": "shots/project-2.svg",
-     "source": "shots/project-2.svg",
-     "alt": "TermFlow screenshot 1",
-     "xray": false
-    }
-   ],
-   "lines": [
-    "# TermFlow",
-    "",
-    "\u0001IMG0\u0001",
-    "",
-    "### A fast terminal multiplexer and task runner with live dependency graphs and structured log filtering.",
-    "",
-    "TermFlow orchestrates local microservices and build pipelines from a single",
-    "declarative manifest. It streams colorized output, detects port conflicts",
-    "automatically, and exports execution timelines.",
-    "",
-    "Built with Go · Terminal · Docker · Linux",
-    "",
-    "[Visit](https://github.com/alexrivera/termflow)"
-   ]
-  },
-  {
-   "repo": "tracekit",
-   "url": "https://github.com/alexrivera/tracekit",
-   "description": "Zero-overhead OpenTelemetry trace viewer that runs entirely in the browser from JSONL trace dumps.",
-   "tag": "Observability · TypeScript",
-   "stars": null,
-   "language": "TypeScript",
-   "pushed": null,
-   "forks": null,
-   "watchers": null,
-   "issues": null,
-   "license": null,
-   "created": null,
-   "branch": "main",
-   "commits": null,
-   "files": null,
-   "counts": {},
-   "github": "https://github.com/alexrivera/tracekit",
-   "stack": [
-    "TypeScript",
-    "React",
-    "Canvas",
-    "OpenTelemetry"
+    "Scrum",
+    "Jira",
+    "Roadmapping",
+    "SaaS"
    ],
    "images": [],
    "lines": [
-    "# TraceKit",
+    "# Hatch Social",
     "",
     "",
-    "### Zero-overhead OpenTelemetry trace viewer that runs entirely in the browser from JSONL trace dumps.",
+    "### All-in-one creator platform for content creators, students and entrepreneurs.",
     "",
-    "TraceKit lets engineers inspect distributed traces locally without spinning",
-    "up heavy observability backends. Drop a trace file into the browser and",
-    "inspect flamegraphs, critical paths, and span attributes.",
+    "Product and delivery management for a creator platform: roadmap, backlog,",
+    "sprint delivery and stakeholder alignment from idea to launch.",
     "",
-    "Built with TypeScript · React · Canvas · OpenTelemetry",
+    "Built with Scrum · Jira · Roadmapping · SaaS",
     "",
-    "[Visit](https://github.com/alexrivera/tracekit)"
+    "[Visit](https://hatch.social/)"
    ]
   },
   {
-   "repo": "schemasync",
-   "url": "https://github.com/alexrivera/schemasync",
-   "description": "Automated database migration validator that catches breaking schema changes and missing indexes in CI.",
-   "tag": "Tooling · Python",
+   "repo": "tivitime",
+   "url": "https://tivitime.com/",
+   "description": "Multi-platform video streaming app (M3U / Xtream Codes) on web and Google Play.",
+   "tag": "Mobile · Streaming",
    "stars": null,
-   "language": "Python",
+   "language": "Product ownership",
    "pushed": null,
    "forks": null,
    "watchers": null,
@@ -170,35 +71,112 @@
    "commits": null,
    "files": null,
    "counts": {},
-   "github": "https://github.com/alexrivera/schemasync",
+   "github": null,
    "stack": [
+    "Product ownership",
+    "Android",
+    "Web",
+    "Agile"
+   ],
+   "images": [],
+   "lines": [
+    "# TiviTime",
+    "",
+    "",
+    "### Multi-platform video streaming app (M3U / Xtream Codes) on web and Google Play.",
+    "",
+    "Took a streaming product to web and Android: requirements, user stories,",
+    "release planning and coordination of design, development and QA.",
+    "",
+    "Built with Product ownership · Android · Web · Agile",
+    "",
+    "[Visit](https://tivitime.com/)"
+   ]
+  },
+  {
+   "repo": "oomco-app-oman-oil",
+   "url": "https://play.google.com/store/apps/details?id=com.oomcoapp",
+   "description": "Loyalty, fuel cards, top-ups and station locator app for Oman Oil Marketing.",
+   "tag": "Mobile · Enterprise",
+   "stars": null,
+   "language": "Project management",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": null,
+   "stack": [
+    "Project management",
+    "Mobile",
+    "Stakeholders"
+   ],
+   "images": [],
+   "lines": [
+    "# OOMCO app (Oman Oil)",
+    "",
+    "",
+    "### Loyalty, fuel cards, top-ups and station locator app for Oman Oil Marketing.",
+    "",
+    "Client delivery for an enterprise loyalty app: scope, schedule, stakeholder",
+    "updates and launch on Google Play.",
+    "",
+    "Built with Project management · Mobile · Stakeholders",
+    "",
+    "[Visit](https://play.google.com/store/apps/details?id=com.oomcoapp)"
+   ]
+  },
+  {
+   "repo": "aws-covid-19-data-pipeline",
+   "url": "https://github.com/MuhammadUsama-Ashraf",
+   "description": "End-to-end ETL on AWS S3, Glue, Athena and Data Catalog (Atomcamp bootcamp).",
+   "tag": "Data · AWS",
+   "stars": null,
+   "language": "AWS",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": "https://github.com/MuhammadUsama-Ashraf",
+   "stack": [
+    "AWS",
     "Python",
-    "PostgreSQL",
-    "GitHub Actions"
+    "SQL",
+    "ETL"
    ],
    "images": [],
    "lines": [
-    "# SchemaSync",
+    "# AWS COVID-19 data pipeline",
     "",
     "",
-    "### Automated database migration validator that catches breaking schema changes and missing indexes in CI.",
+    "### End-to-end ETL on AWS S3, Glue, Athena and Data Catalog (Atomcamp bootcamp).",
     "",
-    "SchemaSync parses SQL and ORM migrations in pull requests, simulates lock",
-    "contention against production table statistics, and posts actionable safety",
-    "reports.",
+    "Data engineering project: ingest raw COVID-19 data to S3, catalogue with",
+    "Glue, query with Athena and model the results with SQL and Python.",
     "",
-    "Built with Python · PostgreSQL · GitHub Actions",
+    "Built with AWS · Python · SQL · ETL",
     "",
-    "[Visit](https://github.com/alexrivera/schemasync)"
+    "[Visit](https://github.com/MuhammadUsama-Ashraf)"
    ]
   },
   {
-   "repo": "minikv",
-   "url": "https://github.com/alexrivera/minikv",
-   "description": "A minimal Raft-backed key-value store built to explore consensus algorithms and deterministic simulation testing.",
-   "tag": "Storage · C",
+   "repo": "workflow-automations",
+   "url": "https://www.linkedin.com/in/muhamad-usama-ashraf/",
+   "description": "Make, Zapier and n8n scenarios connecting forms, CRMs, Airtable, Notion and Google Sheets.",
+   "tag": "Automation · No-code",
    "stars": null,
-   "language": "C",
+   "language": "Make",
    "pushed": null,
    "forks": null,
    "watchers": null,
@@ -209,63 +187,27 @@
    "commits": null,
    "files": null,
    "counts": {},
-   "github": "https://github.com/alexrivera/minikv",
+   "github": null,
    "stack": [
-    "C",
-    "Networking",
-    "Raft"
+    "Make",
+    "Zapier",
+    "n8n",
+    "HubSpot"
    ],
    "images": [],
    "lines": [
-    "# MiniKV",
+    "# Workflow automations",
     "",
     "",
-    "### A minimal Raft-backed key-value store built to explore consensus algorithms and deterministic simulation testing.",
+    "### Make, Zapier and n8n scenarios connecting forms, CRMs, Airtable, Notion and Google Sheets.",
     "",
-    "MiniKV implements leader election, log replication, and snapshot compaction",
-    "in under 2,000 lines of C with a deterministic network simulator.",
+    "Automations for Virtue Xolutions and its clients: webhooks, data stores and",
+    "email/CRM workflows in Kit, MailerLite, ActiveCampaign and HubSpot that",
+    "remove manual work.",
     "",
-    "Built with C · Networking · Raft",
+    "Built with Make · Zapier · n8n · HubSpot",
     "",
-    "[Visit](https://github.com/alexrivera/minikv)"
-   ]
-  },
-  {
-   "repo": "dotfiles",
-   "url": "https://github.com/alexrivera/dotfiles",
-   "description": "Modular Neovim, Fish shell, and tmux configuration tuned for fast keyboard-driven development.",
-   "tag": "Config · Neovim",
-   "stars": null,
-   "language": "Lua",
-   "pushed": null,
-   "forks": null,
-   "watchers": null,
-   "issues": null,
-   "license": null,
-   "created": null,
-   "branch": "main",
-   "commits": null,
-   "files": null,
-   "counts": {},
-   "github": "https://github.com/alexrivera/dotfiles",
-   "stack": [
-    "Lua",
-    "Neovim",
-    "Shell"
-   ],
-   "images": [],
-   "lines": [
-    "# Dotfiles",
-    "",
-    "",
-    "### Modular Neovim, Fish shell, and tmux configuration tuned for fast keyboard-driven development.",
-    "",
-    "Cross-platform terminal environment with custom Lua plugins, minimal LSP",
-    "setup, and synchronized color palettes.",
-    "",
-    "Built with Lua · Neovim · Shell",
-    "",
-    "[Visit](https://github.com/alexrivera/dotfiles)"
+    "[Visit](https://www.linkedin.com/in/muhamad-usama-ashraf/)"
    ]
   }
  ],
@@ -604,83 +546,65 @@
  },
  "work": [
   {
-   "when": "06/2024 – present",
-   "title": "Senior Systems Engineer",
-   "org": "CloudScale",
-   "where": "San Francisco · Hybrid",
-   "desc": "Leading the distributed query execution engine and low-latency telemetry pipeline in Rust and Go.",
-   "url": "https://example.com/cloudscale"
+   "when": "09/2023 – present",
+   "title": "Technical Project Manager / Product Owner",
+   "org": "Virtue Xolutions",
+   "where": "Remote · international clients",
+   "desc": "Project and product manager for selected products, owning the lifecycle from ideation to launch. Lead design, development and QA teams; built no-code automations in Make, Zapier and n8n and CRM workflows in HubSpot and ActiveCampaign."
   },
   {
-   "when": "03/2022 – 05/2024",
-   "title": "Software Engineer",
-   "org": "DevFlow",
-   "where": "Remote",
-   "desc": "Built CLI developer tooling, local sandbox runtimes, and real-time build log streaming for 50k+ engineers.",
-   "url": "https://example.com/devflow"
+   "when": "04/2023 – 08/2023",
+   "title": "Digital Project Strategist",
+   "org": "Futurealiti",
+   "where": "Pakistan",
+   "desc": "Planned, ran and monitored digital projects: schedules, resources, budgets and risk, keeping stakeholders aligned."
   },
   {
-   "when": "01/2021 – present",
-   "title": "Core Maintainer",
-   "org": "OpenTrace",
-   "where": "Open source",
-   "desc": "Maintaining open-source distributed tracing SDKs and terminal visualization tools.",
-   "url": "https://github.com/alexrivera"
+   "when": "04/2020 – 08/2023",
+   "title": "Technical Project Manager (Product)",
+   "org": "Devolics",
+   "where": "Pakistan · US clients",
+   "desc": "Owned the product lifecycle from concept to release, including the TV Time tracking app. Scrum Master for distributed teams; market and competitive research."
   },
   {
-   "when": "05/2020 – 08/2020",
-   "title": "Open Source Fellow",
-   "org": "SystemsLab",
-   "where": "Remote",
-   "desc": "Implemented zero-copy serialization primitives and benchmarked memory-mapped storage formats."
+   "when": "01/2023 – 03/2023",
+   "title": "Technical Content Writer",
+   "org": "Cubix",
+   "where": "Pakistan",
+   "desc": "Technical documentation, user guides and whitepapers written with product teams."
+  },
+  {
+   "when": "12/2019 – 12/2021",
+   "title": "Project Coordinator",
+   "org": "Trade Wheels",
+   "where": "Pakistan · Chinese clients",
+   "desc": "Managed international client relationships and introduced project tracking and reporting tools."
+  },
+  {
+   "when": "04/2019 – 11/2019",
+   "title": "Project Coordinator",
+   "org": "PK SOL",
+   "where": "Pakistan",
+   "desc": "Scheduling, implementation and tracking of software initiatives; flagged risks with proposed fixes."
   }
  ],
- "talks": [
-  {
-   "name": "Systems Conf",
-   "place": "San Francisco, USA",
-   "when": "Oct 2025",
-   "lat": 37.77,
-   "lon": -122.41,
-   "desc": "Building deterministic simulation harnesses for storage engines — catching race conditions before production.",
-   "url": "https://example.com/talk-1",
-   "photos": []
-  },
-  {
-   "name": "Open Source Summit",
-   "place": "London, UK",
-   "when": "May 2024",
-   "lat": 51.51,
-   "lon": -0.13,
-   "desc": "Designing zero-dependency developer tools that run fast on every platform.",
-   "url": "https://example.com/talk-2",
-   "photos": []
-  }
- ],
+ "talks": [],
  "links": [
   {
    "label": "Email",
-   "url": "mailto:hello@alexrivera.dev"
-  },
-  {
-   "label": "GitHub",
-   "url": "https://github.com/alexrivera"
+   "url": "mailto:mo.usamaashraf9@gmail.com"
   },
   {
    "label": "LinkedIn",
-   "url": "https://www.linkedin.com/in/alexrivera"
+   "url": "https://www.linkedin.com/in/muhamad-usama-ashraf/"
   },
   {
-   "label": "X / Twitter",
-   "url": "https://x.com/alexrivera"
-  },
-  {
-   "label": "Blog",
-   "url": "https://alexrivera.dev/blog"
+   "label": "GitHub",
+   "url": "https://github.com/MuhammadUsama-Ashraf"
   }
  ],
  "more": [
-  "minikv",
-  "dotfiles"
+  "aws-covid-19-data-pipeline",
+  "workflow-automations"
  ]
 }
